@@ -705,9 +705,9 @@
     const iconMap = {
       haldi: "haldi-bowl",
       "pasupu-kotnam": "pasupu-kotnam",
-      "bonalu-pellikuthuru": "bonalu-pellikuthuru",
-      bonalu: "bonalu-pellikuthuru",
-      pellikuthuru: "pelli-seat",
+      "bonalu-pelliKoduku": "bonalu-pelliKoduku",
+      bonalu: "bonalu-pelliKoduku",
+      pelliKoduku: "pelli-seat",
       pellikoduku: "pelli-seat",
       mehendi: "mehendi",
       mehndi: "mehendi",

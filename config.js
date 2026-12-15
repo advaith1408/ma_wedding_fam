@@ -47,7 +47,7 @@ window.WEDDING_CONFIG = {
   },
 
   // Events Schedule ("The Wedding Journey")
-  // Available icon types: "mehendi", "sangeet", "haldi", "pasupu-kotnam", "bonalu-pellikuthuru", "pellikuthuru", "pellikoduku", "wedding", "reception", "engagement", "pooja", "sweets", "other"
+  // Available icon types: "mehendi", "sangeet", "haldi", "pasupu-kotnam", "bonalu-pelliKoduku", "pelliKoduku", "pellikoduku", "wedding", "reception", "engagement", "pooja", "sweets", "other"
   eventsHeading: "The Wedding Journey",
   eventsSubtitle: "Walk with us, function to function, to the sacred hour.",
   events: [
@@ -70,8 +70,8 @@ window.WEDDING_CONFIG = {
       mapLink: "https://maps.app.goo.gl/4YRYkj4aCGj8ug666?g_st=ic"
     },
     {
-      name: "Bonalu & Pelli Kuthuru",
-      type: "bonalu-pellikuthuru",
+      name: "Bonalu & Pelli Koduku",
+      type: "bonalu-pelliKoduku",
       date: "Tuesday, 29th December 2026",
       time: "",
       venue: "",
