@@ -58,16 +58,16 @@ window.WEDDING_CONFIG = {
       time: "",
       venue: "",
       dressCode: null,
-      mapLink: "https://share.google/SlZHIQZn9IvENWVkT"
+      mapLink: "https://maps.app.goo.gl/4YRYkj4aCGj8ug666?g_st=ic"
     },
     {
       name: "Mehndi",
       type: "mehendi",
-      date: "Monday, 28th December 2026",
+      date: "Sunday, 27th December 2026",
       time: "",
       venue: "",
       dressCode: null,
-      mapLink: "https://share.google/SlZHIQZn9IvENWVkT"
+      mapLink: "https://maps.app.goo.gl/4YRYkj4aCGj8ug666?g_st=ic"
     },
     {
       name: "Bonalu & Pelli Kuthuru",
@@ -76,7 +76,16 @@ window.WEDDING_CONFIG = {
       time: "",
       venue: "",
       dressCode: null,
-      mapLink: "https://share.google/SlZHIQZn9IvENWVkT"
+      mapLink: "https://maps.app.goo.gl/4YRYkj4aCGj8ug666?g_st=ic"
+    },
+    {
+      name: "Veeranna Prasthanam",
+      type: "pooja",
+      date: "Wednesday, 30th December 2026",
+      time: "",
+      venue: "",
+      dressCode: null,
+      mapLink: "https://maps.app.goo.gl/4YRYkj4aCGj8ug666?g_st=ic"
     },
     {
       name: "Wedding",
@@ -86,6 +95,15 @@ window.WEDDING_CONFIG = {
       venue: "LN Convention, Sangareddy",
       dressCode: "",
       mapLink: "https://share.google/2IQJ7A6iaRJTNFpbs"
+    },
+    {
+      name: "Reception",
+      type: "reception",
+      date: "Saturday, 2nd January 2027",
+      time: "7:30 PM",
+      venue: "",
+      dressCode: null,
+      mapLink: "https://maps.app.goo.gl/Nh7XvyzguE6STXAC7?g_st=ic"
     }
   ],
 
