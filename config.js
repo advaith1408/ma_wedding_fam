@@ -63,7 +63,7 @@ window.WEDDING_CONFIG = {
     {
       name: "Mehndi",
       type: "mehendi",
-      date: "Sunday, 28th December 2026",
+      date: "Monday, 28th December 2026",
       time: "",
       venue: "",
       dressCode: null,
