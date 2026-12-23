@@ -8,7 +8,7 @@
  */
 window.WEDDING_CONFIG = {
   // Set to true to display Bride's name first, false to display Groom's name first
-  brideFirst: true,
+  brideFirst: false,
 
   // Page & SEO Metadata
   pageTitle: "Manoj Kumar & Arpitha Wedding Invitation",
@@ -63,7 +63,7 @@ window.WEDDING_CONFIG = {
     {
       name: "Mehndi",
       type: "mehendi",
-      date: "Sunday, 27th December 2026",
+      date: "Sunday, 28th December 2026",
       time: "",
       venue: "",
       dressCode: null,
